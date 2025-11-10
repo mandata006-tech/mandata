@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>내면의 개혁 가이드</title>
+    <!-- Paperlogy 폰트 적용 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/subsets/Paperlogy-dynamic-subset.css" type="text/css"/>
+    <style>
+        /* Classic Academia Theme Variables */
+        :root {
+            --primary-color: #800000; /* Maroon */
+            --background-color: #fdf6e3; /* Parchment */
+            --text-color: #4a443a; /* Dark Brown */
+            --card-bg-color: #ffffff;
+            --secondary-color: #800000;
+        }
+
+        body {
+            font-family: "Paperlogy", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Mobile Layout Container */
+        .app-container {
+            max-width: 450px; /* Typical mobile width constraint */
+            margin: 0 auto;
+            min-height: 100vh;
+            background-color: var(--background-color);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* Header Styling with Logo and Title */
+        header {
+            display: flex;
+            align-items: center;
+            padding: 15px 20px;
+            background-color: var(--card-bg-color);
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        header img {
+            height: 30px;
+            margin-right: 15px;
+            border: none;
+        }
+
+        header h1 {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin: 0;
+            font-weight: bold;
+        }
+
+        /* Main Content Grid for 10 Features */
+        .main-content {
+            padding: 20px 15px;
+        }
+
+        h2.section-title {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            text-align: center;
+            border-bottom: 1px dashed var(--text-color);
+            padding-bottom: 10px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* Auto-fitting for mobile width */
+            gap: 15px;
+        }
+
+        .feature-card {
+            background-color: var(--card-bg-color);
+            border: 1px solid var(--secondary-color);
+            border-left: 5px solid var(--primary-color);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 120px;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-card h3 {
+            color: var(--primary-color);
+            font-size: 1.1rem;
+            margin-top: 0;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .feature-card p {
+            font-size: 0.85rem;
+            color: var(--text-color);
+            opacity: 0.8;
+            margin: 0;
+        }
+
+        /* Footer/Navigation */
+        footer {
+            position: sticky;
+            bottom: 0;
+            width: 100%;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+            font-size: 0.75rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* Content Optimization for Long Text */
+        .feature-card p strong {
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+
+<div class="app-container">
+    <header>
+        <!-- 로고와 제목 -->
+        <a href='https://ifh.cc/v-tXASKr' target='_blank'>
+            <img src='https://ifh.cc/g/tXASKr.png' border='0' alt="Logo">
+        </a>
+        <h1>내면의 개혁 가이드</h1>
+    </header>
+
+    <div class="main-content">
+        <h2 class="section-title">요시야 개혁에서 찾는 10가지 회복의 길</h2>
+        
+        <div class="feature-grid">
+
+            <!-- 1. 영적 현황 진단 (Source: 시대 평가, 형식만 남은 신앙) -->
+            <div class="feature-card" onclick="alert('현재 영적 상태를 진단합니다.')">
+                <h3>01. 영적 현황 진단</h3>
+                <p>내 마음속 성전이 무너져 있지는 않은지, 형식만 남아있는 신앙은 아닌지 점검합니다.</p>
+            </div>
+
+            <!-- 2. 정직한 행보 트래커 (Source: 좌우로 치우치지 아니하였다) -->
+            <div class="feature-card" onclick="alert('정직한 행보를 기록하고 좌우 치우침을 확인합니다.')">
+                <h3>02. 정직한 행보 트래커</h3>
+                <p>하나님 보시기에 <strong>정직히 행한</strong> 일과 치우쳤던 순간을 기록하고 추적합니다.</p>
+            </div>
+
+            <!-- 3. 회복의 첫걸음 (Source: 비로소 다윗의 하나님을 찾았다) -->
+            <div class="feature-card" onclick="alert('하나님을 인격적으로 찾기 시작한 시점을 기록합니다.')">
+                <h3>03. 회복의 첫걸음</h3>
+                <p>단순한 종교생활이 아닌, <strong>비로소 하나님께 마음이 향한</strong> 진정한 만남의 때를 기록합니다.</p>
+            </div>
+
+            <!-- 4. 내면의 우상 청산 목록 (Source: 우상을 부수고 뼈를 불살랐다) -->
+            <div class="feature-card" onclick="alert('나의 우상(인정, 돈, 성공, 습관, 자존심)을 식별하고 제거 계획을 세웁니다.')">
+                <h3>04. 우상 청산 목록</h3>
+                <p>하나님보다 더 의지하는 <strong>사람의 인정, 돈, 자존심</strong> 등 마음속의 우상을 식별합니다.</p>
+            </div>
+
+            <!-- 5. 온전한 순종 챌린지 (Source: 부분 순종이 아닌 온전한 순종) -->
+            <div class="feature-card" onclick="alert('99%가 아닌 온전한 순종을 위한 실천 계획을 세웁니다.')">
+                <h3>05. 온전한 순종 챌린지</h3>
+                <p><strong>‘이 정도는 괜찮겠지’</strong>라는 타협 없이, 온전한 순종을 위한 실천 항목을 점검합니다.</p>
+            </div>
+
+            <!-- 6. 마음 성전 건축 가이드 (Source: 무너진 성전 수리) -->
+            <div class="feature-card" onclick="alert('마음의 제단, 기도, 예배의 회복 단계별 가이드입니다.')">
+                <h3>06. 마음 성전 건축 가이드</h3>
+                <p>무너진 <strong>기도, 예배, 공동체</strong>의 중심을 회복하기 위한 단계별 수리 가이드입니다.</p>
+            </div>
+            
+            <!-- 7. 예배 생명력 측정기 (Source: 예배는 있지만 감격이 없는 신앙) -->
+            <div class="feature-card" onclick="alert('예배의 감격과 생명력을 주기적으로 측정합니다.')">
+                <h3>07. 예배 생명력 측정기</h3>
+                <p>형식적인 예배가 아닌, <strong>감격과 생명이 회복된</strong> 예배의 상태를 측정하고 관리합니다.</p>
+            </div>
+
+            <!-- 8. 삶의 왕좌 헌신 서약 (Source: 하나님이 다시 왕이 되신 사건) -->
+            <div class="feature-card" onclick="alert('내 삶의 왕좌에 주님을 다시 모시는 서약을 기록합니다.')">
+                <h3>08. 삶의 왕좌 헌신 서약</h3>
+                <p>“주님, 제 삶의 왕좌에 주님을 다시 모시겠습니다”라는 <strong>결단</strong>을 서약하고 선포합니다.</p>
+            </div>
+
+            <!-- 9. 방향 전환 결단 기록 (Source: 회개는 눈물이 아니라 결단, 방향) -->
+            <div class="feature-card" onclick="alert('회개의 결단을 기록하고, 하나님 쪽으로 방향을 설정합니다.')">
+                <h3>09. 방향 전환 결단 기록</h3>
+                <p>눈물이 아닌, <strong>하나님 쪽으로 방향을 바꾼</strong> 구체적인 회개와 결단의 내용을 기록합니다.</p>
+            </div>
+
+            <!-- 10. 부르심에 대한 응답 (Source: 내가 누구를 보내며, 응답하는 사람) -->
+            <div class="feature-card" onclick="alert('세상을 새롭게 하는 부르심에 응답하는 서약입니다.')">
+                <h3>10. 부르심 응답 서약</h3>
+                <p>“내가 여기 있나이다, 나를 보내소서”라고 <strong>세상을 새롭게 할 부르심</strong>에 응답합니다.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2025. Spiritual Reform Guide App Prototype. All Rights Reserved.
+    </footer>
+</div>
+
+<script>
+    // [3단계] 최종 검증 및 출력 - 규칙 1, 2, 3, 4 적용
+    document.addEventListener('DOMContentLoaded', () => {
+        // 규칙 1: JavaScript 실행 시점 보장 (DOMContentLoaded)
+        
+        const cards = document.querySelectorAll('.feature-card');
+        if (cards) {
+            // 규칙 2: Null-Safe DOM Access
+            
+            // Note: For this prototype, all actions are simple alert messages defined inline (onclick).
+            // A production app would navigate to new screens here.
+
+            // 규칙 3: 명시적인 UI 초기화 (N/A for simple card grid)
+            // 규칙 4: FOUC 방지 (N/A, default styles are set in CSS)
+        }
+    });
+</script>
+
+</body>
+</html>
